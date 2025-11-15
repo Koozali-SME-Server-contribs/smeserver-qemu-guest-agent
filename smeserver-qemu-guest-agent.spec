@@ -1,6 +1,6 @@
 %define name smeserver-qemu-guest-agent
 %define version 0.1
-%define release 4
+%define release 5
 Summary: Plugin to enable add qemu-guest-agent support to Koozali SME
 Name: %{name}
 Version: %{version}
@@ -22,6 +22,9 @@ The qemu-guest-agent is a helper daemon, which is installed in the guest.
 It is used to exchange information between the host and guest, and to execute command in the guest. 
 
 %changelog
+* Sat Nov 15 2025 Jean-Philippe Pialasse <jpp@koozali.org> 0.1-5.sme
+- filter qemu-ga from message
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.1-4.sme
 - Fix e-smith references in smeserver-qemu-guest-agent [SME: 12732]
 

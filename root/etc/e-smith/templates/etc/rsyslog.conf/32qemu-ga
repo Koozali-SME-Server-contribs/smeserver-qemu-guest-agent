@@ -1,0 +1,2 @@
+#qemu
+:programname, isequal, "qemu-ga" stop

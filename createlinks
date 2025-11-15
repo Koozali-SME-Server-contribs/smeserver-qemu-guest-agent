@@ -10,6 +10,7 @@ $event = "smeserver-qemu-guest-agent";
 
 foreach my $file (qw(
                 /etc/systemd/system-preset/49-koozali.preset
+		/etc/rsyslog.conf
 ))
 {
     templates2events( $file, $event );
@@ -19,3 +20,5 @@ foreach my $file (qw(
 event_link("systemd-default", $event, "10");
 event_link("systemd-reload", $event, "50");
 
+safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/rsyslog");
+#safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/qemu-guest-agent");
